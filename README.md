@@ -12,5 +12,5 @@ Welcome to my github page, feel free to checkout my repositories.
 ## 🧰 Stacks
 
 <p align="left">
-  <img src="/src/Stacks.png" alt="techStacks" width="50%"/>
+  <img src="/src/Stacks.png" alt="techStacks"/>
 </p>
