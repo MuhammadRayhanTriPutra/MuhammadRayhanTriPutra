@@ -1,5 +1,5 @@
 
-# Hej, ray [here](https://mrtp.me)!
+# Hej, ray here!
 
 Welcome to my github page, feel free to checkout my repositories.
 
@@ -9,8 +9,3 @@ Welcome to my github page, feel free to checkout my repositories.
 🎓 Esa Unggul University Student\
 🤓 Tech Enthusiast
 
-## 🧰 Stacks
-
-<p align="left">
-  <img src="/src/Stacks.png" alt="Tech Stacks"/>
-</p>
